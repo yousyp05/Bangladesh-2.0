@@ -1,3 +1,11 @@
+/*  */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.open-sans-text {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,12 +18,32 @@
     max-width: 1280px;
     margin: 0 auto;
 }
+body{
+    background-color: #F1F1F3;
+}
 
 /* Flex box */
-.flex{
+.flex {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
+}
+
+/* common Button */
+.btn {
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    padding: 13px 26px;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px lavender;
+    transition: 0.5s;
+    border: none;
+}
+
+.btn:hover {
+    transform: scale(1.1);
 }
 
 /* ALL H2 */
@@ -27,15 +55,8 @@
     margin-bottom: 32px;
 }
 
-/* nav hading */
-.bangladesh{
-    font-weight: 700;
-    font-size: 30px;
-    color: #0E0E0E;
-}
-
 /* Text */
-.text{
+.text {
     font-size: 16px;
     line-height: 24px;
     color: rgba(14, 14, 14, 0.7);
@@ -43,52 +64,99 @@
 
 /* Global style End *************/
 
-/* Nav bar */
-.nav{
+/********** Nav bar **********/
+.nav {
+    display: flex;
+    justify-content: space-between;
     margin-top: 31px;
     margin-bottom: 31px;
 }
 
+.nav-bangladesh {
+    font-weight: 700;
+    font-size: 30px;
+    color: #0E0E0E;
+}
 
-/* nav btn */
 .nav-btn {
-    border: 1px solid #006A50;
-    background: transparent;
+    font-size: 18px;
     color: #006A50;
+    border: 0.01px solid #10b98f;
+    background: transparent;
+    padding: 15px 30px;
+    border-radius: 5px;
 }
 
+.nav-btn:hover {
+    background-color: #09a37d;
+    color: white;
+    transform: scale(1.2);
+}
+.nav-btn:focus{
+     background-color: #09a37d;
+     color: white;
+}
+ .nav-btn:active{
+    background-color: #00ff40;
+ }
+/* ************* */
 
-/* Hero */
-.hero{
- background-color: #C6E4D6;
- border-radius: 24px;
- margin-top: 33px;
- margin-bottom: 80px;
+/*********** Hero ************/
+.hero {
+    background-color: #C6E4D6;
+    border-radius: 24px;
+    margin-top: 33px;
+    margin-bottom: 80px;
 }
 
-h1{
+.hero-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+}
+
+h1 {
     font-size: 55px;
     font-weight: 700;
+    margin-top: 16px;
 }
 
-.half-with{
-    
-}
-
-/* Hero div */
-.hero-text{
+.hero-half-with img {
+    width: ;
+    margin: 80px auto;
     position: relative;
-  padding-top: 137px;
-  padding-bottom: 137px;
-   padding-left: 60px;
+    left: 100px;
 }
-.hero-img{
-position: relative;
-right: -80px;
+
+.hero-text {
+    margin-left: 80px;
 }
+
+.hero-h3 {
+    color: #0E0E0E;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.hero-btn {
+    background-color: rgba(0, 106, 80, 1);
+    border:1px solid #006A50;
+    padding: 17px 34px;
+    margin-top: 24px;
+}
+
+.hero-btn:hover {
+    background-colo: #09a37d;
+    background: transparent;
+    color: #0E0E0E;
+    border: 0.01px solid #09a37d;
+}
+
+/*********** Hero  End ************/
 
 /* Pillars of "Bangladesh 2.0" */
-.h5{
+.h5 {
     font-weight: 700;
     font-size: 20px;
     color: rgba(14, 14, 14, 0.8);
@@ -96,4 +164,289 @@ right: -80px;
     padding-bottom: 12px;
 }
 
+.pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: ;
+}
+
+.pillar-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 5px 5px 8px rgb(227, 227, 231);
+}
+
 /* The Vision of Future */
+/* The Vision of Future box model */
+.The-Vision-text {
+    margin-bottom: 32px;
+}
+
+.vision-grid {
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.vision-box {
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.vision-box1 {
+    background-color: rgba(84, 144, 245, 0.2);
+}
+
+.vision-box2 {
+    background-color: rgba(198, 228, 214, 1);
+}
+
+.vision-box3 {
+    background-color: rgba(247, 235, 207, 1);
+}
+
+.vision-btn {
+
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.vision-btn:hover {
+    color: #0E0E0E;
+    background: transparent;
+}
+
+.vision-btn1 {
+    background-color: #5490F5;
+    border: 0.01px solid #5490F5;
+}
+
+.vision-btn1:hover {
+    border: 0.01px solid #5490F5;
+}
+
+.vision-btn2 {
+    background-color: #09A15C;
+    border: 0.01px solid #09A15C;
+}
+
+.the-vision-btn2:hover {
+    border: 0.01px solid #09A15C;
+}
+
+.vision-btn3 {
+    background-color: #FFC239;
+    border: 0.01px solid #FFC239;
+}
+
+.vision-btn3:hover {
+    border: 0.01px solid #FFC239;
+}
+
+/* Dr. Muhammad Yunus section */
+.yunus {
+    background-color: white;
+    border: 1px solid;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    padding: 48px 25px;
+    margin-top: 32px;
+    color: rgba(14, 14, 14, 0.8);
+}
+
+.yunus-bg {
+    background-image: url(./assets/quote-bg.png);
+    background-repeat: no-repeat;
+}
+
+.dr {
+    font-weight: 600;
+    font-size: 20;
+    color: rgba(14, 14, 14, 0.8);
+    padding-top: 12px;
+    padding-bottom: 4px;
+}
+
+.chief {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.6);
+}
+
+/* Your Opinion Matters */
+.your-opinion-main{
+    border-radius: 16px;
+    padding: 32px;
+    background-color: white;
+}
+.Your-opinion {
+    
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid;
+    padding: 25px 24px;
+}
+
+.opinion-head {
+    background-color: #C6E4D6;
+}
+
+.opinion1 {
+    border-top: none;
+}
+
+.opinion2 {
+    border-top: none;
+}
+
+.opinion3 {
+    border-top: none;
+}
+
+.opinion-titel {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.your-opinion-btn {
+    border: 0.5px solid;
+    background-color: rgba(9, 161, 92, 0.15);
+    border-radius: 5px;
+    color: rgba(14, 14, 14, 1);
+    padding: 10px 14px;
+}
+
+/* Recent News */
+.news-box{
+    border: 1px solid rgb(255, 255, 255);
+    padding: 48px;
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    margin-top: 32px;
+    box-shadow: 1px 1px 5px  #e2dada;
+}
+.news-img{
+    border-radius: 24px;
+}
+.news-content{
+    gap: 30px;
+}
+.news-inbox-h2{
+    font-weight: 600;
+    font-size: 32px;
+    color: #0E0E0E;
+}
+.dat-time{
+    justify-content: flex-start;
+    gap: 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 16px;
+}
+.news-btn{
+    background-color: #006A50;
+   margin-top: 32px;
+}
+.news2{
+    flex-direction: row-reverse;
+}
+
+/* donate-box */
+.donate-box{
+    border: 1px solid black;
+    padding-right: 105px;
+    padding-left: 105px;
+    margin-top: 80px;
+    border: none;
+}
+.donate-text{
+    text-align: center;
+    padding-bottom: 32px;
+}
+.donate-h2{
+    margin-top: 0px;
+    margin-bottom: 24px;
+}
+.donate-card-box{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+   padding:0 32px 32px 32px;
+}
+.donate-card{
+    background-color: white;
+    font-weight: 700;
+    color: #0E0E0E;
+    border: 1px solid #dbd9d9;
+    padding: 40px;
+    text-align: center;
+    border-radius: 16px;
+    transition: 0.7s;
+    cursor: pointer;
+}
+.donate-card:hover{
+    background-color: #C6E4D6;
+}
+.donate-input{
+    font-size: 20px;
+    color: rgba(14, 14, 14, 0.3);
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background-color: white;
+    padding: 20px 360px;
+    border-radius: 10px;
+}
+.donate-input-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* Subscribe Newsletter */
+.Subscribe{
+    background-color: #C6E4D6;
+    padding: 80px 265px;
+    margin-top: 80px;
+    border-radius: 24px;
+    text-align: center;
+}
+.Subscribe-h2{
+    margin-bottom: 16px;
+}
+.Subscribe-text{
+    margin-left: 64px;
+    margin-right: 64px;
+    margin-bottom: 24px;
+}
+.Subscribe-input{
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 24px;
+   
+}
+.email-box{
+    border: none;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 15px;
+    background-color: white;
+}
+.Subscribe-btn{
+    background-color: #006A50;
+    border-radius: 0 8px 8px 0;
+   
+}
+/*Footer------Bangladesh 2.0 */
+.footer-h2{
+    text-align: center;
+}
+.footer-icon{
+display: flex;
+justify-content: center;
+gap: 23px;
+font-size: 25px;
+margin-bottom: 50px;
+}
